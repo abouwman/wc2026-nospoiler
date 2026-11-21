@@ -1,5 +1,35 @@
 [
   {
+    "id": "m-chi-alg",
+    "stage": "group",
+    "date": "2026-11-21",
+    "home": "CHI",
+    "away": "ALG",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "WT7KY2ko_ig",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-jpn-col",
+    "stage": "group",
+    "date": "2026-11-21",
+    "home": "JPN",
+    "away": "COL",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "J9850b39qU8",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-civ-uzb",
     "stage": "group",
     "date": "2026-11-20",
