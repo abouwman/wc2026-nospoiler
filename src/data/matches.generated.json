@@ -1,5 +1,65 @@
 [
   {
+    "id": "m-uru-hai",
+    "stage": "group",
+    "date": "2026-11-22",
+    "home": "URU",
+    "away": "HAI",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "hhyPebX10xs",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-qat-egy",
+    "stage": "group",
+    "date": "2026-11-22",
+    "home": "QAT",
+    "away": "EGY",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "_4dZsVpoKbs",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-fra-ksa",
+    "stage": "group",
+    "date": "2026-11-22",
+    "home": "FRA",
+    "away": "KSA",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "SuL8cDPa-GI",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-den-aus",
+    "stage": "group",
+    "date": "2026-11-22",
+    "home": "DEN",
+    "away": "AUS",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "rBT6POJb1uc",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-chi-alg",
     "stage": "group",
     "date": "2026-11-21",
