@@ -1,5 +1,20 @@
 [
   {
+    "id": "m-uzb-jam",
+    "stage": "group",
+    "date": "2026-11-23",
+    "home": "UZB",
+    "away": "JAM",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "JpLx_06N90E",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-uru-hai",
     "stage": "group",
     "date": "2026-11-22",
