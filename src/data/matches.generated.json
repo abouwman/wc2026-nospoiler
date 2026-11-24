@@ -1,5 +1,35 @@
 [
   {
+    "id": "m-mex-cmr",
+    "stage": "group",
+    "date": "2026-11-24",
+    "home": "MEX",
+    "away": "CMR",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "_Zco_huNr8U",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-jpn-srb",
+    "stage": "group",
+    "date": "2026-11-24",
+    "home": "JPN",
+    "away": "SRB",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "fwmui9tFzL0",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-uzb-jam",
     "stage": "group",
     "date": "2026-11-23",
