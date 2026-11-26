@@ -1,5 +1,35 @@
 [
   {
+    "id": "m-mar-esp",
+    "stage": "group",
+    "date": "2026-11-26",
+    "home": "MAR",
+    "away": "ESP",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "tr7SqpfS2VM",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-jam-civ",
+    "stage": "group",
+    "date": "2026-11-26",
+    "home": "JAM",
+    "away": "CIV",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "z2IkFZeVkUY",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-den-arg",
     "stage": "group",
     "date": "2026-11-25",
@@ -2461,6 +2491,10 @@
       "en": {
         "extended": {
           "id": "Rouzq1yDV-Q",
+          "geo": "US"
+        },
+        "short": {
+          "id": "Q_Zko7YJa6k",
           "geo": "US"
         }
       },
