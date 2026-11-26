@@ -1,5 +1,80 @@
 [
   {
+    "id": "m-den-arg",
+    "stage": "group",
+    "date": "2026-11-25",
+    "home": "DEN",
+    "away": "ARG",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "tVgHalWj1Oc",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-pan-egy",
+    "stage": "group",
+    "date": "2026-11-25",
+    "home": "PAN",
+    "away": "EGY",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "75UMcqVkltM",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-hai-ksa",
+    "stage": "group",
+    "date": "2026-11-25",
+    "home": "HAI",
+    "away": "KSA",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "Uu3JAe7dKoY",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-uru-fra",
+    "stage": "group",
+    "date": "2026-11-25",
+    "home": "URU",
+    "away": "FRA",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "dB92eBwKpLU",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-ecu-kor",
+    "stage": "group",
+    "date": "2026-11-25",
+    "home": "ECU",
+    "away": "KOR",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "nVIbpfoUiaI",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-mex-cmr",
     "stage": "group",
     "date": "2026-11-24",
