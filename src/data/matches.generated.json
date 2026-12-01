@@ -1,5 +1,35 @@
 [
   {
+    "id": "m-egy-col",
+    "stage": "group",
+    "date": "2026-12-01",
+    "home": "EGY",
+    "away": "COL",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "Xz9XCLc1o8I",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
+    "id": "m-aus-sen",
+    "stage": "group",
+    "date": "2026-12-01",
+    "home": "AUS",
+    "away": "SEN",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "GSZemW4tfwk",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-esp-uzb",
     "stage": "group",
     "date": "2026-11-30",
