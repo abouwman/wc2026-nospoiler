@@ -1,5 +1,20 @@
 [
   {
+    "id": "m-cro-arg",
+    "stage": "group",
+    "date": "2026-12-03",
+    "home": "CRO",
+    "away": "ARG",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "APlldxivg2M",
+          "geo": "US"
+        }
+      }
+    }
+  },
+  {
     "id": "m-egy-col",
     "stage": "group",
     "date": "2026-12-01",
