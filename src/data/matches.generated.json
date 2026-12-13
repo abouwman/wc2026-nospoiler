@@ -1,5 +1,21 @@
 [
   {
+    "id": "m-sen-fra",
+    "stage": "group",
+    "date": "2026-12-13",
+    "home": "SEN",
+    "away": "FRA",
+    "videos": {
+      "en": {
+        "short": {
+          "id": "EjgtXoKEvKs",
+          "geo": "US"
+        }
+      }
+    },
+    "bbc": "m002y37w"
+  },
+  {
     "id": "m-esp-sen",
     "stage": "group",
     "date": "2026-12-10",
